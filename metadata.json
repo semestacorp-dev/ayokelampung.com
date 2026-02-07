@@ -1,0 +1,7 @@
+{
+  "name": "Ayo Ke Lampung - News & Tourism Portal",
+  "description": "The ultimate digital gateway to explore Lampung's rich wildlife, stunning beaches, and vibrant cultural heritage. Stay updated with the latest news and discover your next adventure in Sumatra's hidden gem.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
