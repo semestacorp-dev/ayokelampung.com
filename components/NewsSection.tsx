@@ -18,7 +18,7 @@ const NEWS_MOCK: NewsItem[] = [
     title: 'Modernisasi Bandara Radin Inten II Siap Sambut Wisatawan Internasional',
     excerpt: 'Pemerintah Provinsi Lampung menargetkan peningkatan konektivitas udara untuk mendukung pariwisata bahari...',
     category: 'Infrastructure',
-    imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109c0f2?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Radin_Inten_2_Airport.jpg/250px-Radin_Inten_2_Airport.jpg',
     date: '22 May 2024'
   },
   {

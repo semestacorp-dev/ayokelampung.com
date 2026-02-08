@@ -15,6 +15,18 @@ export interface SecurityContext {
   isMfaVerified: boolean;
 }
 
+export type PartnerType = 'Dinas' | 'Corporate' | 'Institution' | 'Affiliate' | 'Publisher' | 'Venue';
+
+export interface Partner {
+  id: string;
+  name: string;
+  type: PartnerType;
+  region?: string;
+  status: 'Active' | 'Pending' | 'Suspended';
+  joinDate: string;
+  contactEmail: string;
+}
+
 export interface NewsItem {
   id: string;
   title: string;
